@@ -1,5 +1,18 @@
 # Ubuntu-Troubleshooting
 
+hardisk mount issue
+```
+ sudo ntfsfix /dev/sda1
+ sudo mount -t ntfs3 /dev/sda1 /mnt\n
+ dmesg | tail -50\n
+ sudo dmesg | tail -50\n
+ sudo mount -t ntfs3 -o ro,force /dev/sda1 /mnt\n
+ sudo mount -t ntfs3 -o force /dev/sda1 /mnt\n
+ sudo ntfsfix --clear-dirty /dev/sda1\n
+ sudo mount -t ntfs3 /dev/sda1 /mnt\n
+ sudo testdisk\n
+```
+
 Users folder rights
 ```
 Everyone
