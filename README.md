@@ -1,5 +1,14 @@
 # Ubuntu-Troubleshooting
 
+live bootcd
+```
+tar -xzf ventoy-*.tar.gz
+cd ventoy-*
+lsblk
+sudo sh Ventoy2Disk.sh -i /dev/sda
+```
+
+
 hardisk mount issue
 ```
  sudo ntfsfix /dev/sda1
