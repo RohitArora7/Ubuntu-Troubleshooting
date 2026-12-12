@@ -1,5 +1,15 @@
 # Ubuntu-Troubleshooting
 
+github
+```
+https://download-directory.github.io/
+gitdiagram
+gitingest
+gitmcp.io
+githubbox
+github1s
+```
+
 live bootcd
 ```
 tar -xzf ventoy-*.tar.gz
