@@ -1,5 +1,36 @@
 # Ubuntu-Troubleshooting
 
+meta data clean
+```
+over write title
+exiftool -Title="New PDF Title" -overwrite_original input.pdf
+
+
+overwrite meta data
+exiftool -all= input.pdf
+
+
+check meta data
+exiftool input.pdf
+```
+
+docker clean
+```
+docker kill $(docker ps -q)
+docker rm -f $(docker ps -aq)
+docker rmi -f $(docker images -aq)
+docker volume rm $(docker volume ls -q)
+docker network prune -f
+docker builder prune -a -f
+
+
+docker ps -a
+docker images -a
+docker volume ls
+docker network ls
+docker system df
+```
+
 github
 ```
 https://download-directory.github.io/
